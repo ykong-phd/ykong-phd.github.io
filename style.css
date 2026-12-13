@@ -465,3 +465,7 @@ a:hover {
 .nowrap {
   white-space: nowrap;
 }
+
+#about h3 {
+  margin-top: 22px;
+}
